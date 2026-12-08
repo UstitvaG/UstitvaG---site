@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Astitva Gangwar — Available for work, practicing problem solving and building for the web."
+    />
+    <meta name="theme-color" content="#111415" />
+    <title>Astitva G</title>
+    <script>
+      (function () {
+        var theme;
+        try {
+          theme = localStorage.getItem("portfolio-theme");
+        } catch (error) {
+          console.error("Unable to read the saved portfolio theme.", error);
+        }
+
+        if (theme !== "light" && theme !== "dark") {
+          theme = window.matchMedia("(prefers-color-scheme: light)").matches
+            ? "light"
+            : "dark";
+        }
+
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="portfolio-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+    
+      <p class="header-note">
+        <span aria-hidden="true"></span>Open to work
+      </p>
+    </header>
+
+    <nav class="site-nav" aria-label="Section navigation">
+      <a href="#top" aria-label="Introduction">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m3.5 10 8.5-7 8.5 7v10.5h-6v-7h-5v7h-6z" />
+        </svg>
+        <span>Intro</span>
+      </a>
+      <a href="#stack" aria-label="Technology stack">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16" />
+        </svg>
+        <span>Stack</span>
+      </a>
+      <a href="#projects" aria-label="Projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+          <rect x="14" y="14" width="7" height="7" rx="1" />
+        </svg>
+        <span>Work</span>
+      </a>
+      <a href="#coding-activity" aria-label="Coding activity">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16" />
+        </svg>
+        <span>Coding</span>
+      </a>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Switch to light mode"
+        aria-pressed="false"
+      >
+        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z" />
+        </svg>
+        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+        </svg>
+      </button>
+    </nav>
+
+    <main id="main">
+      <section class="hero page-width" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="availability">
+            <span aria-hidden="true"></span>
+            <a href="mailto:astitv87@gmail.com" class="hire-link">
+              ↗ Hire Me
+            </a>
+          </p>
+          <h1 id="hero-title">
+            Astitva g
+            <svg
+              class="verified-badge"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-label="Verified"
+              role="img"
+            >
+              <path
+                d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .495.083.965.238 1.4-1.272.65-2.147 2.02-2.147 3.6 0 1.457.748 2.795 1.867 3.48-.05.19-.083.39-.083.595 0 2.21 1.71 3.998 3.818 3.998.47 0 .92-.084 1.336-.25.62 1.333 1.926 2.25 3.437 2.25s2.817-.917 3.437-2.25c.415-.165.866-.25 1.336-.25 2.11 0 3.818-1.79 3.818-4 0-.205-.034-.405-.084-.595 1.12-.685 1.868-2.023 1.868-3.48zm-11.454 4.34-3.32-3.32 1.415-1.415 1.905 1.905 4.775-4.775 1.415 1.415-6.19 6.19z"
+                fill="#1D9BF0"
+              />
+            </svg>
+          </h1>
+          <p class="hero-intro">
+            I start every morning with Striver’s A2Z sheet and a brute-force
+            idea I’m not satisfied with yet.
+          </p>
+          <div class="contact-copy">
+            <div class="footer-profile-links">
+              <a
+                href="https://github.com/ustitvaG"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                class="social-icon"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="20"
+                  height="20"
+                  fill="none"
+                  stroke="#FFFFFF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                  ></path>
+                </svg>
+              </a>
+
+              <a
+                href="https://x.com/ustitvaG"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+                class="social-icon"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="#FFFFFF"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.743l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://linkedin.com/in/ustitvag"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                class="social-icon"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 14 14"
+                  fill="#377AE8"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M10.1016 11.9046H11.7023C11.7603 11.9046 11.8159 11.8816 11.857 11.8406C11.898 11.7996 11.921 11.744 11.9211 11.686L11.9219 8.30397C11.9219 6.5363 11.541 5.17759 9.47526 5.17759C8.69001 5.14839 7.94948 5.55319 7.54988 6.22912C7.54793 6.23241 7.54496 6.23496 7.54141 6.2364C7.53787 6.23783 7.53396 6.23807 7.53027 6.23707C7.52658 6.23607 7.52332 6.23389 7.52099 6.23087C7.51866 6.22785 7.51738 6.22414 7.51734 6.22032V5.55953C7.51734 5.50151 7.4943 5.44587 7.45327 5.40485C7.41225 5.36383 7.35661 5.34078 7.29859 5.34078H5.77954C5.72152 5.34078 5.66588 5.36383 5.62486 5.40485C5.58384 5.44587 5.56079 5.50151 5.56079 5.55953V11.6856C5.56079 11.7436 5.58384 11.7993 5.62486 11.8403C5.66588 11.8813 5.72152 11.9044 5.77954 11.9044H7.38013C7.43815 11.9044 7.49379 11.8813 7.53481 11.8403C7.57584 11.7993 7.59888 11.7436 7.59888 11.6856V8.65741C7.59888 7.80117 7.76131 6.97194 8.82284 6.97194C9.86929 6.97194 9.88285 7.95173 9.88285 8.71287V11.6859C9.88285 11.7439 9.9059 11.7996 9.94692 11.8406C9.98795 11.8816 10.0436 11.9046 10.1016 11.9046ZM2.07812 3.26091C2.07812 3.90972 2.61226 4.44358 3.26113 4.44358C3.90983 4.44352 4.44363 3.90934 4.44363 3.26063C4.44352 2.61193 3.90966 2.07812 3.26091 2.07812C2.61198 2.07812 2.07812 2.61209 2.07812 3.26091ZM2.4587 11.9046H4.06142C4.11944 11.9046 4.17508 11.8816 4.2161 11.8406C4.25713 11.7996 4.28017 11.7439 4.28017 11.6859V5.55953C4.28017 5.50151 4.25713 5.44587 4.2161 5.40485C4.17508 5.36383 4.11944 5.34078 4.06142 5.34078H2.4587C2.40068 5.34078 2.34504 5.36383 2.30402 5.40485C2.26299 5.44587 2.23995 5.50151 2.23995 5.55953V11.6859C2.23995 11.7439 2.26299 11.7996 2.30402 11.8406C2.34504 11.8816 2.40068 11.9046 2.4587 11.9046Z"
+                    fill="#377AE8"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://codeforces.com/profile/Astitva0011"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Codeforces"
+                class="social-icon"
+              >
+                <img
+                  src="logos/codeforces.png"
+                  alt=""
+                  width="20"
+                  height="20"
+                  loading="lazy"
+                />
+              </a>
+              <a
+                href="https://takeuforward.org/profile/ustitvag"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Take U Forward"
+                class="social-icon"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 27 21"
+                  fill="#FFFFFF"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M20.0547 3.09322C21.0405 3.02285 22.2162 3.05106 23.2192 3.04703C24.4527 4.62342 25.6328 6.85019 26.8535 8.50655C26.0441 9.18308 21.1301 13.7002 20.6141 13.9252C19.1581 14.0093 17.4455 13.9447 15.9713 13.9598C12.5963 13.9942 9.17458 13.9124 5.80447 13.966C5.29149 15.9429 4.60527 18.8116 4.23645 20.8052L0 20.798V20.6486C0.288055 19.6736 0.537812 18.4533 0.768622 17.4491L2.04101 11.8766C2.37695 10.4052 2.61524 8.96821 3.25319 7.51645C5.92211 1.44265 12.6659 3.39408 17.866 3.05693C18.4713 3.01767 19.4708 3.03728 20.0547 3.09322ZM6.91816 9.96297L18.472 9.96852C18.1908 11.1543 17.772 12.7166 17.574 13.8851C19.4172 12.1301 21.6293 10.1523 23.5641 8.50263C22.3944 6.75206 21.2514 4.87418 20.0647 3.15983C19.7143 4.32493 19.3681 5.92785 19.1198 7.13862L12.6642 7.19262C9.4686 7.22867 8.2533 6.70353 6.91816 9.96297Z"
+                    fill="#FFFFFF"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://hashnode.com/@astitv799"
+                class="social-icon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Hashnode"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                >
+                  <path
+                    fill="#1D9BF0"
+                    d="m22.351 8.019l-6.37-6.37a5.63 5.63 0 0 0-7.962 0l-6.37 6.37a5.63 5.63 0 0 0 0 7.962l6.37 6.37a5.63 5.63 0 0 0 7.962 0l6.37-6.37a5.63 5.63 0 0 0 0-7.962M12 15.953a3.953 3.953 0 1 1 0-7.906a3.953 3.953 0 0 1 0 7.906"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="skills section page-width"
+        id="stack"
+        aria-labelledby="skills-title"
+      >
+        <div class="section-heading skills-heading">
+          <span class="section-index">A compact stack</span>
+          <h2 id="skills-title">Tools I use.</h2>
+          <p>
+            Listed without rankings. The work matters more than a progress bar.
+          </p>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul>
+              <li>C++</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web &amp; backend</h3>
+            <ul>
+              <li>HTML &amp; CSS</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud &amp; foundations</h3>
+            <ul>
+              <li>AWS</li>
+              <li>DSA</li>
+              <li>DBMS</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="projects section page-width"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="projects-heading">
+          <div class="section-heading">
+            <span class="section-index">Selected work</span>
+            <h2 id="projects-title">Maps. Forecasts. Tasks.</h2>
+          </div>
+          <p>Energy forecasting, flood reports, and task management.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <a
+              class="project-preview"
+              href="https://kj8wnq-wind.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open GB Wind live application"
+            >
+              <img
+                src="project-previews/gb-wind.png"
+                alt="GB Wind Decision View showing the January 2026 forecast and actual generation analysis."
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="project-card-body">
+              <p class="project-type">Energy decision support</p>
+              <h3>GB Wind Day-Ahead Procurement Support</h3>
+              <p class="project-description">
+                Reconstructs the latest GB wind forecast available at the 11:00
+                UTC D−1 cutoff, then compares it with half-hourly actuals for
+                January 2026.
+              </p>
+              <ul class="project-highlights" aria-label="Implemented features">
+                <li>Decision-time forecast vs. actual</li>
+                <li>MAE, RMSE, MAPE and horizon analysis</li>
+              </ul>
+              <ul class="tag-list project-tags" aria-label="Technologies used">
+                <li>React</li>
+                <li>Vite</li>
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>Recharts</li>
+                <li>Elexon BMRS</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="project-button"
+                  href="https://github.com/UstitvaG/kj8wnq-wind"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+                <a
+                  class="project-button project-button-primary"
+                  href="https://kj8wnq-wind.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+              </div>
+              <p class="project-note">
+                Historical January 2026 scope · not a live forecast
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-preview"
+              href="http://waterwatch-ustitvag-2026.s3-website.ap-south-1.amazonaws.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open WaterWatch live application"
+            >
+              <img
+                src="project-previews/waterwatch.png"
+                alt="WaterWatch deployed interface showing its location search and OpenStreetMap flood-reporting map."
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="project-card-body">
+              <p class="project-type">Flood reporting map</p>
+              <h3>WaterWatch</h3>
+              <p class="project-description">
+                Crowd-reports flooded and waterlogged streets on a shared map,
+                helping nearby people spot hazards before choosing a route.
+              </p>
+              <ul class="project-highlights" aria-label="Implemented features">
+                <li>Pin by map or current GPS location</li>
+                <li>Severity levels and optional photo reports</li>
+              </ul>
+              <ul class="tag-list project-tags" aria-label="Technologies used">
+                <li>Leaflet</li>
+                <li>OpenStreetMap</li>
+                <li>Python Lambda</li>
+                <li>API Gateway</li>
+                <li>DynamoDB</li>
+                <li>S3</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="project-button"
+                  href="https://github.com/UstitvaG/waterwatch-aws"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+                <a
+                  class="project-button project-button-primary"
+                  href="http://waterwatch-ustitvag-2026.s3-website.ap-south-1.amazonaws.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a
+              class="project-preview"
+              href="https://todoing-chi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Todoing frontend"
+            >
+              <img
+                src="project-previews/todoing.png"
+                alt="Todoing task interface with task counters, a new-task field, and theme toggle."
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <div class="project-card-body">
+              <p class="project-type">Full-stack task manager</p>
+              <h3>Todoing</h3>
+              <p class="project-description">
+                A browser-based task manager with a separate Express REST API
+                for creating, editing, completing, and deleting tasks.
+              </p>
+              <ul class="project-highlights" aria-label="Implemented features">
+                <li>Task and completion counters</li>
+                <li>Dark and light themes</li>
+              </ul>
+              <ul class="tag-list project-tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>Vercel</li>
+                <li>Zerops</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  class="project-button"
+                  href="https://github.com/UstitvaG/todo-project"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+                <a
+                  class="project-button project-button-primary"
+                  href="https://todoing-chi.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Live demo</a
+                >
+                <a
+                  class="project-button"
+                  href="https://nodejs-2d76-3000.prg1.zerops.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Backend API</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="coding-activity page-width"
+        id="coding-activity"
+        aria-labelledby="coding-activity-title"
+      >
+        <div class="coding-activity-heading">
+          <div>
+            <span class="section-index">Take U Forward</span>
+            <h2 id="coding-activity-title">Coding activity.</h2>
+          </div>
+          <a
+            class="contribution-profile-link"
+            href="https://takeuforward.org/profile/ustitvag"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View TUF profile <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <dl
+          class="contribution-statistics"
+          id="contribution-statistics"
+          aria-label="Take U Forward activity statistics"
+          hidden
+        >
+          <div class="contribution-stat" id="stat-total-contributions" hidden>
+            <dt>Total Contributions</dt>
+            <dd id="value-total-contributions"></dd>
+          </div>
+          <div class="contribution-stat" id="stat-active-days" hidden>
+            <dt>Active Days</dt>
+            <dd id="value-active-days"></dd>
+          </div>
+          <div class="contribution-stat" id="stat-best-streak" hidden>
+            <dt>Best Streak</dt>
+            <dd id="value-best-streak"></dd>
+          </div>
+          <div class="contribution-stat" id="stat-contests" hidden>
+            <dt>Contests Participated</dt>
+            <dd id="value-contests"></dd>
+          </div>
+        </dl>
+        <p
+          class="contribution-state"
+          id="contribution-state"
+          role="status"
+          aria-live="polite"
+        >
+          Loading contribution activity…
+        </p>
+        <div class="contribution-heatmap" id="contribution-heatmap" hidden>
+          <p class="contribution-year" id="contribution-year"></p>
+          <div
+            class="contribution-scroll"
+            id="contribution-scroll"
+            role="region"
+            tabindex="0"
+            aria-label="Scrollable yearly contribution heatmap"
+          >
+            <div class="contribution-chart" id="contribution-chart">
+              <div
+                class="contribution-months"
+                id="contribution-months"
+                aria-hidden="true"
+              ></div>
+              <div class="contribution-weekdays" aria-hidden="true">
+                <span>Sun</span>
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+              </div>
+              <div
+                class="contribution-grid"
+                id="contribution-grid"
+                role="group"
+                aria-label="Daily contribution counts"
+              ></div>
+            </div>
+          </div>
+          <div class="contribution-legend" aria-label="Contribution intensity">
+            <span>Less</span>
+            <div class="contribution-legend-swatches" aria-hidden="true">
+              <span class="contribution-day" data-level="0"></span>
+              <span class="contribution-day" data-level="1"></span>
+              <span class="contribution-day" data-level="2"></span>
+              <span class="contribution-day" data-level="3"></span>
+              <span class="contribution-day" data-level="4"></span>
+            </div>
+            <span>More</span>
+          </div>
+        </div>
+      </section>
+      
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="wordmark footer-wordmark" href="#top" aria-label="Back to top">
+        <span class="wordmark-mark" aria-hidden="true">A</span>
+        <span>Made with love by UstitvaG.</span>
+      </a>
+      <p>© <span id="year">2026</span> Astitva Gangwar</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </footer>
+    <span class="custom-cursor custom-cursor-ring" aria-hidden="true"></span>
+    <span class="custom-cursor custom-cursor-dot" aria-hidden="true"></span>
+  </body>
+</html>
