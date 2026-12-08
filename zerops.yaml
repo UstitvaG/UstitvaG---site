@@ -1,0 +1,4 @@
+zerops:
+  - setup: app
+    run:
+      base: alpine/static
