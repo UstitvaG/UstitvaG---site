@@ -1,4 +1,13 @@
 zerops:
   - setup: app
+    build:
+      base: alpine@3.20
+      deployFiles:
+        - index.html
+        - script.js
+        - portfolio.css
+        - styles.css
+        - logos
+        - project-previews
     run:
       base: alpine/static
